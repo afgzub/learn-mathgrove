@@ -2,9 +2,9 @@
 
 **A math learning project by [@afgzub](https://github.com/afgzub)**
 
-[**Open Mathgrove →**](https://mathgrove.global-gate-9411.chatgpt.site)
+[**Start practicing at mathgrove.devs.surf →**](https://mathgrove.devs.surf)
 
-I built Mathgrove to help students figure out *why* a step works. You can watch a video, reveal the reasoning one line at a time, and then try a new question on your own.
+I made Mathgrove for the moment when you understand the first line of a math problem but have no idea how the solution got to the second. Pick a lesson, reveal one step at a time, and try a new problem while the idea is still fresh.
 
 ## Try it in two minutes
 
@@ -28,6 +28,6 @@ The six courses include 146 worked lessons, 141 distinct YouTube videos, and 1,7
 
 ## Save your progress
 
-Choose **Create profile** to keep studying across devices. Save the private code somewhere safe. You need both your username and code to log in, and a lost code cannot be reset. Never share a private code in a GitHub issue.
+Use **Quick start** for practice in this browser. Choose **Create profile** to keep studying across devices. Save the private code somewhere safe. You need both your username and code to log in, and a lost code cannot be reset. Never share a private code in a GitHub issue.
 
 This repository showcases the project. The app runs on a separate server, and the assessment bank stays private.
