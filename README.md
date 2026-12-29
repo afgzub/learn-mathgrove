@@ -31,7 +31,3 @@ The six courses include 146 worked lessons, 141 distinct YouTube videos, and 1,7
 Use **Quick start** for practice in this browser. Choose **Create profile** to keep studying across devices. Save the private code somewhere safe. You need both your username and code to log in, and a lost code cannot be reset. Never share a private code in a GitHub issue.
 
 This repository showcases the project. The app runs on a separate server, and the assessment bank stays private.
-
-## Feedback
-
-If a step is confusing or a video stops working, [email me at tgguihfrr@gmail.com](mailto:tgguihfrr@gmail.com) with the course, lesson title, and what happened. Please leave out your name, login code, and other personal details.
